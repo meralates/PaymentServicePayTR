@@ -1,0 +1,6 @@
+@PackageCheck_HostAddress = http://localhost:5160
+
+GET {{PackageCheck_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
